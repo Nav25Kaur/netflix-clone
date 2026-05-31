@@ -14,7 +14,9 @@
             <img src="assets/images/netflix-logo.png" alt="logo">
             <div>
                 <p>English</p>
-                <button>Sign In</button>
+                <a href="sign-in.html">
+                    <button>Sign In</button>
+                </a>
             </div>
         </nav>
         <div class="hero-sec">
@@ -23,8 +25,8 @@
             <h3>Ready to watch? Enter your email to create or restart your membership.
             </h3>
             <div class="hero-input">
-                <input placeholder="Email address">
-                <button>Get Started</button>
+                <input type="email" class="email" placeholder="Email address">
+                <button class="getStarted">Get Started <span class="arrow">❯</span></button>
             </div>
         </div>
     </div>
@@ -71,36 +73,93 @@
     </div>
     <div class="panel4">
         <h2>Frequently Asked Questions</h2>
-        <button>What is Netflix?
-        </button>
-        <button>
-            How much does Netflix cost?
-        </button>
-        <button>
-            Where can I watch?
-        </button>
-        <button>
-            How do I cancel?
-        </button>
-        <button>What can I watch on Netflix?</button>
-        <button>Is Netflix good for kids?</button>
+        <div class="faq">
+            <button class="question" onclick="toggleFAQ(this)">What is Netflix?
+                <span class="icon">+</span>
+            </button>
+            <div class="answer">
+                <p>
+                    Netflix is a streaming service offering movies and TV shows.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq">
+            <button class="question" onclick="toggleFAQ(this)">
+                How much does Netflix cost?
+                <span class="icon">+</span>
+            </button>
+            <div class="answer">
+                <p>
+                    Plans differ according to subscription type.
+                </p>
+            </div>
+        </div>
+        <div class="faq">
+            <button class="question" onclick="toggleFAQ(this)">
+                Where can I watch?
+                <span class="icon">+</span>
+            </button>
+            <div class="answer">
+                <p>
+                    Watch anywhere on mobile, TV, laptop, or tablet.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq">
+            <button class="question" onclick="toggleFAQ(this)">
+                How do I cancel?
+                <span class="icon">+</span>
+            </button>
+            <div class="answer">
+                <p>
+                    You can cancel your subscription anytime online.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq">
+            <button class="question" onclick="toggleFAQ(this)">
+                What can I watch on Netflix?
+                <span class="icon">+</span>
+            </button>
+            <div class="answer">
+                <p>
+                    You can watch movies, TV shows, documentaries, and more.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq">
+            <button class="question" onclick="toggleFAQ(this)">
+                Is Netflix good for kids?
+                <span class="icon">+</span>
+            </button>
+            <div class="answer">
+                <p>
+                    The Netflix Kids experience is included in your membership to give parents control while kids enjoy
+                    family-friendly TV shows and movies.
+                </p>
+            </div>
+        </div>
     </div>
     <div class="panel5">
         <h3>Ready to watch? Enter your email to create or restart your membership.</h3>
         <div class="inputpanel5">
-            <input placeholder="Email address">
-            <button>Get Started</button>
+            <input type="email" class="email" placeholder="Email address">
+            <button class="getStarted">Get Started <span class="arrow">❯</span></button>
         </div>
     </div>
     <div class="footer">
-        <p>Questions? Call <a>000-800-919-1743</a></p>
+        <p>Questions? Call <a id="number">000-800-919-1743</a></p>
         <div class="foot1">
             <ul>
                 <a>FAQ</a>
                 <a>Investor Relations</a>
                 <a>Privacy</a>
                 <a>Speed Test</a>
-               
+
             </ul>
             <ul>
                 <a>Help Centre</a>
@@ -114,7 +173,7 @@
                 <a>Corporate Information</a>
                 <a>Only on Netflix</a>
             </ul>
-            
+
             <ul>
                 <a>Media Centre</a>
                 <a>Terms of Use</a>
@@ -122,14 +181,14 @@
             </ul>
         </div>
     </div>
-        <footer>
+    <footer>
         <select>
             <option>English</option>
         </select>
         <p>Netflix India</p>
         <p>By Navneet Kaur</p>
     </footer>
-   
+    <script src="script.js"></script>
 </body>
 
 </html>
